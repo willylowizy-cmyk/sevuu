@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sevuu</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#c8dbc3;--card:#fff;--ink:#111;--mut:#6f7a6c;--lime:#b7f36b;--line:#e8ece5;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}html,body{min-height:100%}
+body{background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,sans-serif;display:flex;justify-content:center}
+.app{width:100%;max-width:480px;padding:12px 16px 110px}
+.top{display:flex;align-items:center;gap:10px}.top svg{width:54px;height:36px}.top .w{flex:1;line-height:1.2}.top small{color:var(--mut)}
+.av{width:42px;height:42px;border-radius:50%;background:#111;color:var(--lime);display:grid;place-items:center;font-weight:800}
+.bk{background:#111;color:#fff;border-radius:26px;padding:18px;margin-top:16px}
+.bk .r{display:flex;justify-content:space-between;align-items:center}
+select{background:#262626;color:#fff;border:0;border-radius:99px;padding:7px 10px;font:inherit;font-weight:600}
+.bk .b{font-size:34px;font-weight:800;margin:10px 0 2px}.bk small{color:#9a9a9a}
+.pill{background:var(--lime);color:#111;border:0;border-radius:99px;padding:10px 16px;font:inherit;font-weight:800;cursor:pointer}
+.track{height:10px;border-radius:9px;background:#2b2b2b;overflow:hidden;margin:12px 0 6px}.track div{height:100%;background:var(--lime);border-radius:9px}
+.circ{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px}
+.circ button{background:var(--card);border:0;border-radius:22px;padding:12px 4px;font:inherit;font-weight:600;font-size:13px;cursor:pointer;display:grid;gap:6px;place-items:center}
+.circ i{width:34px;height:34px;border-radius:50%;background:#111;color:var(--lime);display:grid;place-items:center;font-style:normal;font-weight:800}
+.circ button:last-child i{background:var(--lime);color:#111}
+.card{background:var(--card);border-radius:24px;padding:16px;margin-top:14px}
+.qs{display:flex;gap:14px;margin-top:10px;overflow-x:auto}.qs button{background:none;border:0;font:inherit;font-size:12px;cursor:pointer;display:grid;gap:4px;place-items:center}
+.qs b{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#dcebd6}
+.row{display:flex;justify-content:space-between;align-items:center;padding:10px 0}.row+.row{border-top:1px solid var(--line)}
+.ic{width:36px;height:36px;border-radius:50%;background:#111;color:var(--lime);display:inline-grid;place-items:center;font-size:13px;font-weight:800;margin-right:10px;vertical-align:middle}
+.mut{color:var(--mut);font-size:12px}.neg{color:#c0392b}.pos{color:#2f8f3a}
+.bars{display:flex;gap:8px;height:130px;align-items:flex-end;margin-top:22px}
+.bars div{flex:1;border-radius:10px 10px 4px 4px;min-height:8px;position:relative}.bars span{position:absolute;top:-17px;left:0;right:0;text-align:center;font-size:11px;color:var(--mut)}
+.leg{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:12px;color:var(--mut)}.leg i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:5px}
+.gt{height:12px;border-radius:9px;background:var(--line);overflow:hidden;margin:10px 0}.gt div{height:100%;background:#111;border-radius:9px}
+.ghost{background:var(--line);border:0;border-radius:99px;padding:8px 14px;font:inherit;cursor:pointer}
+nav{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom,0px));background:#111;border-radius:99px;padding:6px;display:flex;gap:4px}
+nav button{background:none;border:0;color:#aaa;padding:11px 24px;border-radius:99px;cursor:pointer;font:inherit;font-weight:600}
+nav button[aria-current=true]{background:var(--lime);color:#111}
+input,textarea{width:100%;background:#f3f6f1;border:1px solid var(--line);border-radius:14px;padding:12px;margin-top:8px;font:inherit}
+input[type=range]{padding:0;accent-color:#111}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #111;outline-offset:2px}
+.hide{display:none}h2{font-weight:800;margin:20px 0 0}
+@media(prefers-reduced-motion:no-preference){.track div,.gt div{transition:width .5s}}
+</style></head><body><main class="app">
+<header class="top">
+ <svg viewBox="0 0 58 40" role="img" aria-label="Sevuu"><defs><path id="s" d="M52 8H27Q17 8 17 15Q17 21 27 21H43Q53 21 53 28Q53 35 43 35H16" fill="none" stroke="#111" stroke-width="7"/><clipPath id="c1"><rect x="0" y="0" width="5" height="40"/></clipPath><clipPath id="c2"><rect x="8" y="0" width="5" height="40"/></clipPath></defs><use href="#s" transform="translate(-14 0)" clip-path="url(#c1)"/><use href="#s" transform="translate(-7 0)" clip-path="url(#c2)"/><use href="#s"/></svg>
+ <div class="w"><small>Karibu</small><br><b>Welcome back, Amina</b></div><div class="av">A</div>
+</header>
+
+<section id="home">
+ <div class="bk"><div class="r"><small>Balance</small><select id="cur" aria-label="Currency"></select></div>
+  <div class="b" id="bal"></div>
+  <div class="r"><small id="bt"></small><button class="pill" id="setb">Set budget</button></div>
+  <div class="track"><div id="bp"></div></div></div>
+ <div class="circ">
+  <button data-add="exp"><i>−</i>Expense</button><button data-add="inc"><i>+</i>Income</button>
+  <button id="sms"><i>✉</i>M-Pesa SMS</button><button id="newg"><i>★</i>Goal</button></div>
+ <div class="card"><b>Quick send</b><div class="qs" id="qs"></div></div>
+ <div class="card"><b>Where your money went</b><div class="bars" id="bars"></div><div class="leg" id="leg"></div></div>
+ <div class="card"><b>Recent activity</b><div id="list"></div></div>
+</section>
+
+<section id="goals" class="hide"><h2>My savings goals</h2><div id="gl"></div></section>
+
+<section id="sheet" class="card hide" role="dialog" aria-label="Entry form">
+ <b id="st"></b>
+ <div id="f1"><input id="amt" inputmode="decimal" placeholder="Amount"><input id="cat" list="cats" placeholder="Category (Food, Transport, Airtime…)"><datalist id="cats"></datalist><input id="note" placeholder="Note (optional)"></div>
+ <div id="f2" class="hide"><textarea id="smsb" rows="4" placeholder="Paste an M-Pesa or Airtel Money message. Sevuu reads the amount and who it was for."></textarea></div>
+ <div id="f3" class="hide"><input id="gn" placeholder="Goal name (School fees, Land, Trip…)"><input id="gt" inputmode="decimal" placeholder="Target amount"></div>
+ <div id="f4" class="hide"><p id="bv" style="font-size:24px;font-weight:800;margin-top:8px"></p><input type="range" id="br" min="5000" max="200000" step="1000"></div>
+ <p id="msg" class="mut" role="status"></p>
+ <div style="display:flex;gap:8px;margin-top:10px"><button class="pill" id="save">Save</button><button class="ghost" id="cancel">Cancel</button></div>
+</section>
+</main>
+<nav><button data-tab="home" aria-current="true">Home</button><button data-tab="goals">Goals</button></nav>
+<script>
+var CUR={KES:'Ksh',TZS:'TSh',UGX:'USh',RWF:'FRw',ETB:'Br',NGN:'₦',GHS:'GH₵',ZAR:'R'};
+var CATS={Food:'#111',Transport:'#b7f36b',Housing:'#5c6b58',Airtime:'#8fd14f',Family:'#9db79a',Other:'#c9d4c5'};
+var S={cur:'KES',budget:30000,tx:[{t:'inc',a:35000,c:'Other',n:'Salary'},{t:'exp',a:4200,c:'Food',n:'Market'},{t:'exp',a:3000,c:'Transport',n:'Boda & matatu'},{t:'exp',a:1500,c:'Airtime',n:'Data bundle'},{t:'exp',a:1500,c:'Family',n:'Sent to mama'}],goals:[{n:'School fees',t:50000,s:32000},{n:'Emergency fund',t:100000,s:45000}]};
+var FR=['Mama','Baba','Juma','Neema','Chama'];
+try{var x=localStorage.getItem('sevuu2');if(x)S=JSON.parse(x)}catch(e){}
+function save(){try{localStorage.setItem('sevuu2',JSON.stringify(S))}catch(e){}}
+function $(i){return document.getElementById(i)}
+function m(n){return CUR[S.cur]+' '+Math.round(n).toLocaleString('en-US')}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var mode='exp',who='';
+function render(){
+ var inc=0,exp=0,by={};
+ S.tx.forEach(function(x){if(x.t=='inc')inc+=x.a;else{exp+=x.a;by[x.c]=(by[x.c]||0)+x.a}});
+ $('bal').textContent=m(inc-exp);
+ $('bt').textContent=m(exp)+' of '+m(S.budget)+' budget';$('bp').style.width=Math.min(100,exp/S.budget*100)+'%';
+ var ks=Object.keys(by).sort(function(a,b){return by[b]-by[a]});
+ $('bars').innerHTML=ks.map(function(k){var p=Math.round(by[k]/exp*100);return '<div style="height:'+Math.max(p*2.4,8)+'px;background:'+(CATS[k]||'#c9d4c5')+'"><span>'+p+'%</span></div>'}).join('');
+ $('leg').innerHTML=ks.map(function(k){return '<span><i style="background:'+(CATS[k]||'#c9d4c5')+'"></i>'+esc(k)+'</span>'}).join('');
+ $('list').innerHTML=S.tx.slice().reverse().slice(0,6).map(function(x){return '<div class="row"><span><span class="ic">'+esc((x.n||x.c)[0].toUpperCase())+'</span>'+esc(x.n||x.c)+'<br><small class="mut" style="margin-left:46px">'+esc(x.c)+'</small></span><b class="'+(x.t=='inc'?'pos':'neg')+'">'+(x.t=='inc'?'+':'−')+m(x.a)+'</b></div>'}).join('');
+ $('gl').innerHTML=S.goals.map(function(g,i){var p=Math.min(100,Math.round(g.s/g.t*100));return '<div class="card"><div class="row" style="padding:0"><b>'+esc(g.n)+'</b><span class="mut">'+p+'%</span></div><div class="gt"><div style="width:'+p+'%"></div></div><div class="row" style="padding:0"><span class="mut">Saved '+m(g.s)+' of '+m(g.t)+'</span><button class="ghost" data-top="'+i+'">Add '+m(g.t/20)+'</button></div></div>'}).join('');
+}
+function open(k){mode=k;$('sheet').classList.remove('hide');['f1','f2','f3','f4'].forEach(function(f){$(f).classList.add('hide')});
+ $({sms:'f2',goal:'f3',budget:'f4'}[k]||'f1').classList.remove('hide');
+ $('st').textContent={sms:'Read a mobile money message',goal:'New savings goal',budget:'Set monthly budget',inc:'Add income',exp:'Add expense'}[k];
+ $('msg').textContent='';if(k=='budget'){$('br').value=S.budget;$('bv').textContent=m(S.budget)}$('sheet').scrollIntoView({behavior:'smooth'})}
+document.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+ if(b.dataset.add){who='';open(b.dataset.add)}
+ if(b.dataset.q){who=b.dataset.q;open('exp');$('cat').value='Family';$('note').value='Sent to '+who}
+ if(b.id=='sms')open('sms');if(b.id=='newg')open('goal');if(b.id=='setb')open('budget');
+ if(b.id=='cancel')$('sheet').classList.add('hide');
+ if(b.dataset.tab){['home','goals'].forEach(function(t){$(t).classList.toggle('hide',t!=b.dataset.tab)});document.querySelectorAll('nav button').forEach(function(n){n.setAttribute('aria-current',n==b)});$('sheet').classList.add('hide')}
+ if(b.dataset.top!==undefined){var g=S.goals[b.dataset.top];g.s=Math.min(g.t,g.s+g.t/20);save();render()}
+ if(b.id=='save'){
+  if(mode=='budget'){S.budget=+$('br').value}
+  else if(mode=='goal'){var t=parseFloat($('gt').value);if(!$('gn').value||!t){$('msg').textContent='Enter a goal name and a target amount.';return}S.goals.push({n:$('gn').value,t:t,s:0})}
+  else if(mode=='sms'){var s=$('smsb').value,a=s.match(/(?:Ksh|KES|TSh|UGX|USh|GHS|NGN|₦)\.?\s?([\d,]+(?:\.\d+)?)/i);if(!a){$('msg').textContent='No amount found. Paste the full message.';return}
+   var inc=/received|deposited|credited/i.test(s),w=(s.match(/(?:to|from)\s+([A-Z][A-Za-z ]{2,24}?)(?:\s+\d|\s+on|\.|$)/)||[])[1];
+   S.tx.push({t:inc?'inc':'exp',a:parseFloat(a[1].replace(/,/g,'')),c:/airtime|bundle/i.test(s)?'Airtime':'Other',n:(inc?'From ':'To ')+(w||'mobile money')})}
+  else{var v=parseFloat($('amt').value);if(!v){$('msg').textContent='Enter an amount.';return}S.tx.push({t:mode,a:v,c:$('cat').value||'Other',n:$('note').value})}
+  ['amt','cat','note','smsb','gn','gt'].forEach(function(i){$(i).value=''});$('sheet').classList.add('hide');save();render()}
+});
+$('br').oninput=function(){$('bv').textContent=m(+this.value)};
+$('cur').innerHTML=Object.keys(CUR).map(function(k){return '<option>'+k+'</option>'}).join('');
+$('cur').value=S.cur;$('cur').onchange=function(){S.cur=this.value;save();render()};
+$('cats').innerHTML=Object.keys(CATS).map(function(k){return '<option value="'+k+'">'}).join('');
+$('qs').innerHTML=FR.map(function(f){return '<button data-q="'+f+'"><b>'+f[0]+'</b>'+f+'</button>'}).join('');
+render();
+</script></body></html>
